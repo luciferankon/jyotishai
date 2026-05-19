@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:wght@400;600;700&display=swap');
+
+:root {
+  --indigo: #1A0A4E;
+  --gold: #C9A84C;
+  --offwhite: #FDFAF5;
+  --purple: #7C5CBF;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--offwhite);
+  color: var(--indigo);
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Lora', serif;
+}
+
+/* Spiritual gradient backgrounds */
+.bg-sacred {
+  background: linear-gradient(135deg, #1A0A4E 0%, #7C5CBF 50%, #1A0A4E 100%);
+}
+
+.bg-sacred-soft {
+  background: linear-gradient(180deg, #1A0A4E 0%, #2D1569 100%);
+}
+
+.text-gold {
+  color: var(--gold);
+}
+
+/* Glow effects */
+.glow-gold {
+  box-shadow: 0 0 20px rgba(201, 168, 76, 0.3);
+}
+
+/* Card styles */
+.card {
+  @apply bg-white rounded-2xl shadow-lg border border-gray-100 p-6;
+}
+
+.card-sacred {
+  @apply rounded-2xl p-6;
+  background: linear-gradient(135deg, rgba(26,10,78,0.05) 0%, rgba(124,92,191,0.05) 100%);
+  border: 1px solid rgba(201, 168, 76, 0.2);
+}
